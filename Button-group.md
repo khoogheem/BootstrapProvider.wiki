@@ -4,7 +4,8 @@ Groups Buttons
 
 ## Standard Group
 
-*usage:* #button:group:<size>(\<aria-lable\>)
+*usage:* #button:group:\<size\>(\<aria-label\>)
+
 
 **Standard Size**
 ```
@@ -18,7 +19,7 @@ Groups Buttons
 
 **Large Size**
 
-*usage:* #button:group:large(\<aria-lable\>)
+*usage:* #button:group:large(\<aria-label\>)
 
 ```
 #button:group:large("group-button-lg") {
@@ -30,12 +31,50 @@ Groups Buttons
 
 **Small Size**
 
-*usage:* #button:group:small(\<aria-lable\>)
+*usage:* #button:group:small(\<aria-label\>)
 
 ```
 #button:group:small("group-button-sm") {
     #button:primary("Left")
     #button:secondary("Middle")
     #button:success("Right")
+}
+```
+
+## Vertical Button Group
+
+*usage:* #button:group:vertical:\<size\>(\<aria-label\>)
+
+
+**Standard Size**
+```
+#button:group:vertical() {
+    #button:primary("Top")
+    #button:secondary("Middle")
+    #button:success("Bottom")
+}
+```
+
+**Large Size**
+
+*usage:* #button:group:vertical:large(\<aria-label\>)
+
+```
+#button:group:vertical() {
+    #button:primary("Top")
+    #button:secondary("Middle")
+    #button:success("Bottom")
+}
+```
+
+**Small Size**
+
+*usage:* #button:group:vertical(\<aria-label\>)
+
+```
+#button:group:vertical() {
+    #button:primary("Top")
+    #button:secondary("Middle")
+    #button:success("Bottom")
 }
 ```
