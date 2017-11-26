@@ -4,7 +4,7 @@ Groups Buttons
 
 ## Standard Group
 
-*usage:* #button:group:<size>(<aria-lable>)
+*usage:* #button:group:<size>(\<aria-lable\>)
 
 **Standard Size**
 ```
@@ -18,7 +18,7 @@ Groups Buttons
 
 **Large Size**
 
-*usage:* #button:group:large(<aria-lable>)
+*usage:* #button:group:large(\<aria-lable\>)
 
 ```
 #button:group:large("group-button-lg") {
@@ -30,7 +30,7 @@ Groups Buttons
 
 **Small Size**
 
-*usage:* #button:group:small(<aria-lable>)
+*usage:* #button:group:small(\<aria-lable\>)
 
 ```
 #button:group:small("group-button-sm") {
