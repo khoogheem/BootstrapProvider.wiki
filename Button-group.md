@@ -16,7 +16,8 @@ Groups Buttons
 ```
 
 
-**Large Siz**
+**Large Size**
+
 *usage:* #button:group:large(<aria-lable>)
 
 ```
@@ -28,6 +29,7 @@ Groups Buttons
 ```
 
 **Small Size**
+
 *usage:* #button:group:small(<aria-lable>)
 
 ```
