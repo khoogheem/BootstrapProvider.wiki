@@ -1,6 +1,6 @@
 # Alerts
 
-**Alert**
+## Standard Alert
 
 *usage:* #alert:<color>() {
     Body text
@@ -32,7 +32,7 @@
 }
 ```
 
-**Alert Dismissable**
+## Alert Dismissible
 
 *usage:* #alert:dismiss:<color>() {
     Body text
@@ -63,4 +63,11 @@
     This is a dark alert with #link:alert("Get Vapor", "http://vapor.codes"). Give it a click if you like.
 }
 
+```
+
+## Alert Link
+
+*usage:* #link:alert(Title, Link)
+```
+#link:alert("Get Bootstrap", "http://getbootstrap.com")
 ```
